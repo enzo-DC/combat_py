@@ -1,0 +1,15 @@
+class Icones:
+
+    MAGICIEN = "🧙"
+    ROI = "👑"
+    EPEE = "⚔️"
+    BOUCLIER = "🛡️"
+    ECLAIR = "⚡"
+    FEU = "🔥"
+    GLACE = "❄️"
+    ETOILE = "✨"
+    CRANE = "💀"
+    COEUR = "❤️"
+    EXPLOSION = "💥"
+    TROPHEE = "🏆"
+    ESQUIVE = "💨"
